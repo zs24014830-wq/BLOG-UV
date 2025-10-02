@@ -1,0 +1,183 @@
+/* resetear estilos */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    background-color: #f4f4f4;
+    color: #000000;
+    font-family: Arial, sans-serif; /* Aplica la fuente a toda la página */
+}
+
+/* caja principal */
+#agrupar {
+    width: 960px;
+    margin: 15px auto;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* estilo a la cabecera */
+#cabecera {
+    background: #28ad56;
+    border: 2px solid #999;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#cabecera img {
+    width: 100px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 20px;
+}
+
+#cabecera h1 {
+    display: block; /* Este cambio hace que el título ocupe su propia línea */
+    vertical-align: middle;
+    margin: 0;
+    font-size: 2em;
+    text-align: center; /* Agregado para centrar el título */
+}
+
+/*barra de navegación */
+#menu {
+    background: #18529d;
+    padding: 5px 15px;
+}
+
+#menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+#menu li {
+    padding: 10px 15px;
+    font: bold 14px; /* Eliminé la fuente aquí para que herede la del 'body' */
+    color: antiquewhite;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#menu li:hover {
+    background-color: #1a62bb;
+}
+
+/* crear cajas de informacion principal y una columna de informacion secundaria */
+#seccion {
+    float: left;
+    width: 660px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+#columna {
+    float: left;
+    width: 220px;
+    margin: 20px 0px;
+    padding: 20px;
+    background-color: #28ad56;
+    color: #FFFFFF;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+article {
+    background: #ffffff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+article header {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+article hgroup h3 {
+    font-size: 1.5em;
+    color: #18529d;
+    margin: 0 0 5px 0;
+}
+
+article hgroup h4 {
+    font-size: 1em;
+    color: #555;
+    font-weight: normal;
+}
+
+article p {
+    line-height: 1.6;
+}
+
+article figure {
+    margin: 15px 0;
+    text-align: center;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+article figcaption {
+    font-style: italic;
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 5px;
+}
+
+article footer p {
+    text-align: right;
+    font-size: 0.8em;
+    color: #999;
+    margin-top: 10px;
+}
+
+aside {
+    border-radius: 8px;
+}
+
+aside blockquote {
+    background-color: #28ad56;
+    color: #FFFFFF;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #18529d;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    padding: 20px;
+    background: #000000;
+    color: #FFFFFF;
+}
+
+footer small {
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #28ad56;
+    text-decoration: none;
+}
+
+span {
+    font-style: italic;
+}
+
+mark {
+    background-color: #28ad56;
+    color: #FFFFFF;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
